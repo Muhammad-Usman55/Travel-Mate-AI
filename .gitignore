@@ -1,4 +1,4 @@
-﻿# Backend
+# Backend
 FYP_BE/venv/
 FYP_BE/__pycache__/
 FYP_BE/**/__pycache__/
@@ -11,8 +11,21 @@ FYP_FE/.next/
 FYP_FE/.vercel/
 FYP_FE/playwright-report/
 FYP_FE/test-results/
-FYP_FE/.env.local
 
-# General
+# Local configuration and credentials (at any depth)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.streamlit/secrets.toml
+
+# Python and local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
 *.log
 .DS_Store
