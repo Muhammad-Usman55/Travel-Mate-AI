@@ -23,11 +23,13 @@ The frontend and backend are separated into their own folders so each side can b
 
 1. Read the frontend setup guide in [FYP_FE/README.md](FYP_FE/README.md).
 2. Read the backend setup guide in [FYP_BE/readme.md](FYP_BE/readme.md).
-3. Start the backend first, then run the frontend.
-4. Configure the environment variables described in each subproject README.
+3. Configure the environment variables described in each subproject README before starting either service.
+4. Run the backend database migrations from `FYP_BE/`.
+5. Start the backend first, then run the frontend in a separate terminal.
+6. For local WebSocket chat, confirm that `NEXT_PUBLIC_CHAT_BOT_URL` points to `ws://localhost:8000/ws/chat/`. Restart the frontend after changing its environment configuration.
 
 ## Notes
 
 - The frontend expects the backend WebSocket service to be available for chat features.
-- Both projects rely on external API keys for full functionality.
+- Both projects rely on external API keys for full functionality. Keep backend keys in `FYP_BE/.env` and frontend service credentials in `FYP_FE/.env.local`; do not commit either file or expose secrets through `NEXT_PUBLIC_` variables.
 - The root folder also contains project documentation PDFs and supporting assets for the FYP submission.
